@@ -1,1 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "url": "https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/talkweb-v1.0.0/TalkwebAttendance_1.0.0_arm64.apk",
+  "note": "1.首个正式版：自动登录、当月与近12个月考勤、工时计算器。\n2.新增打卡提醒：工作日早晚未打卡时通知，点通知直达 WeLink。"
+}
 
