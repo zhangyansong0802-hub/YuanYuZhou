@@ -3,15 +3,22 @@
   "versionName": "1.0.3",
   "apkUrl": "https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk",
   "url": "https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk",
-  "apkSha256": "1948A262C58FBAB5952DECD28BBA863D22CEDCE75BD1B6391C25E9F66332D15E",
-  "apkSize": 5139747,
+  "apkMirrors": [
+    "https://ghfast.top/https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk",
+    "https://gh-proxy.com/https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk",
+    "https://ghproxy.net/https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk",
+    "https://github.llkk.cc/https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk"
+  ],
+  "apkSha256": "2096AC086F95E3A7E533D6DC3A86A6A43EBFB929B0F5556AD9700ECAB0337C72",
+  "apkSize": 5156131,
   "force": false,
   "changelog": [
-    "1.片源清单重建：剔除 4 个已被端方下线的死源（樱花、U酷、速博、HD(SN)），补齐 5 个可用的新源（巨量、麒麟、花果山、暴风、速播），「最大」资源改为 4 个域名自动回退，第一个不通立刻换下一个",
-    "2.「量子」源从默认首位下移到最后，避免开屏默认源撞上空列表时整页空白",
-    "3.直播频道支持搜索：频道抽屉顶部加了搜索框，遥控器输入中文、全拼、首字母都能定位，比如「湖南」「hunan」「hnws」都指向湖南卫视",
-    "4.新增「短剧」聚合入口：分类条第一个就是短剧，把各源散落的短剧分类合成一个列表，片名跨源去重，快源先出结果，并过滤擦边、成人类内容",
-    "5.延续上一版的网关坏响应修复：片源返回截断响应时自动换参数组合重试，全部失败时本地抢救已拼好的条目"
+    "修复「全部」分类空白：默认分类不再写死 t=13，改为不带分类参数请求，24 个源实测全部正常出片；点进空分类时自动回退到该源第一个有效分类",
+    "创享影视为 3 个域名自动回退（ys.cxkjg.cn / cxys1.top / cxys.top），单域名不可用时不再整页空白",
+    "新增「服务端软报错」识别：源返回 code=1「数据暂时不可用」这类伪成功响应时按故障处理并换源，不再显示成「当前没有影片」",
+    "CK 源已下线（对方站点只剩伦理片/教程两个分类）",
+    "电视直播推荐列表首屏加速：内置 177 条线路先出画面，远程清单谁先回谁先合并、结果落盘缓存 12 小时；超时 15/20 秒收紧到 5/8 秒，启动后 2 秒自动预热",
+    "安装包下载加速：多镜像并行候选（ghfast / gh-proxy / ghproxy / llkk），某个镜像不通自动换下一个"
   ],
-  "note": "TVBox v1.0.2\n1.片源清单重建。\n2.直播频道支持搜索\n3.新增短剧聚合入口。"
+  "note": "TVBox v1.0.3\n1.修复「全部」分类空白：默认不再带 t=13，24 源实测全部出片；空分类自动回退首个有效分类\n2.创享影视三域名自动回退\n3.识别「数据暂时不可用」等软报错，自动换源不再显示空列表\n4.CK 源下线\n5.直播列表秒开：内置线路先出、远程渐进合并、磁盘缓存 12 小时、超时收紧、启动预热\n6.安装包下载多镜像自动切换，不再卡 GitHub 直连"
 }
