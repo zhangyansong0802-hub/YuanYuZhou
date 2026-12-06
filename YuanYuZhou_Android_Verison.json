@@ -1,6 +1,6 @@
 {
-    "versionCode":  12,
-    "versionName":  "1.0.11",
-    "url":  "https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.11/app-release.apk",
-    "note":  "1.新增了加载预热等功能，影视内容加载变快。\n2.修复了投屏概率失败的问题。\n3.新增短剧分类，包含真人短剧与AI短剧。"
+    "versionCode":  14,
+    "versionName":  "1.0.13",
+    "url":  "https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.13/app-release.apk",
+    "note":  "1.优化了已知问题。"
 }
