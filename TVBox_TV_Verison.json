@@ -1,24 +1,6 @@
-{
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk",
-  "url": "https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk",
-  "apkMirrors": [
-    "https://ghfast.top/https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk",
-    "https://gh-proxy.com/https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk",
-    "https://ghproxy.net/https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk",
-    "https://github.llkk.cc/https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.3/TVBox-v1.0.3.apk"
-  ],
-  "apkSha256": "2096AC086F95E3A7E533D6DC3A86A6A43EBFB929B0F5556AD9700ECAB0337C72",
-  "apkSize": 5156131,
-  "force": false,
-  "changelog": [
-    "修复「全部」分类空白：默认分类不再写死 t=13，改为不带分类参数请求，24 个源实测全部正常出片；点进空分类时自动回退到该源第一个有效分类",
-    "创享影视为 3 个域名自动回退（ys.cxkjg.cn / cxys1.top / cxys.top），单域名不可用时不再整页空白",
-    "新增「服务端软报错」识别：源返回 code=1「数据暂时不可用」这类伪成功响应时按故障处理并换源，不再显示成「当前没有影片」",
-    "CK 源已下线（对方站点只剩伦理片/教程两个分类）",
-    "电视直播推荐列表首屏加速：内置 177 条线路先出画面，远程清单谁先回谁先合并、结果落盘缓存 12 小时；超时 15/20 秒收紧到 5/8 秒，启动后 2 秒自动预热",
-    "安装包下载加速：多镜像并行候选（ghfast / gh-proxy / ghproxy / llkk），某个镜像不通自动换下一个"
-  ],
-  "note": "TVBox v1.0.3\n1.修复「全部」分类空白：默认不再带 t=13，24 源实测全部出片；空分类自动回退首个有效分类\n2.创享影视三域名自动回退\n3.识别「数据暂时不可用」等软报错，自动换源不再显示空列表\n4.CK 源下线\n5.直播列表秒开：内置线路先出、远程渐进合并、磁盘缓存 12 小时、超时收紧、启动预热\n6.安装包下载多镜像自动切换，不再卡 GitHub 直连"
+{ 
+  "versionName": "1.0.4",  
+  "versionCode": 5,  
+  "apkUrl": "https://github.com/zhangyansong0802-hub/YuanYuZhou/releases/download/v1.0.4/TVBox-v1.0.4.apk",  
+  "note": "1.更新检查优化。"
 }
